@@ -18,3 +18,10 @@ Due to time and computational constraints, full QLoRA training was not performed
 - Notebook (.ipynb)
 - Dataset (.jsonl)
 - HTML output
+## Results
+
+### Dataset Sample
+![Dataset](dataset.png)
+
+### Model Output
+![Output](output.png)
